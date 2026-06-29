@@ -11,6 +11,7 @@ Documento de engenharia de software para um sistema de gestão de academia: cont
 ## Histórico
 
 - Atividade Somativa 1: primeira versão do documento.
+- Atividade Somativa 2: versão revisada, com ajustes de redação, formatação e conteúdo em todas as seções.
 
 ## Observação sobre os dados
 
